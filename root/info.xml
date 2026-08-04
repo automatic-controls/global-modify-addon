@@ -1,7 +1,7 @@
 <extension version="1">
   <name>AdvGlobalModify</name>
   <description>Provides similar functionality to the native global modify feature, but includes additional features.</description>
-  <version>0.1.0</version>
+  <version>0.1.1</version>
   <vendor>Automatic Controls Equipment Systems, LLC.</vendor>
   <system-menu-provider>aces.webctrl.globalmodify.SystemMenuEditor</system-menu-provider>
 </extension>
